@@ -33,7 +33,8 @@
 | 3D-печатные детали | Образуют раму, корпус и крепления прототипа |
 
 ## Подключение
-<img width="2560" height="1440" alt="photo_4_2026-12-07_21-56-52" src="https://github.com/user-attachments/assets/4551b9db-da02-4d4f-87fb-659a519ba0ca" />
+
+<img width="1280" height="960" alt="photo_2026-11-20_14-09-51" src="https://github.com/user-attachments/assets/7ea7a56e-a754-4ea8-ad1d-39f02c04a990" />
 
 
 | Сигнал | GPIO ESP32-C3 |
