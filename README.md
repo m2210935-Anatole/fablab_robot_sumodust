@@ -33,8 +33,8 @@
 | 3D-печатные детали | Образуют раму, корпус и крепления прототипа |
 
 ## Подключение
+<img width="2560" height="1440" alt="photo_4_2026-12-07_21-56-52" src="https://github.com/user-attachments/assets/4551b9db-da02-4d4f-87fb-659a519ba0ca" />
 
-Назначения выводов взяты из `SUMO_v2_WebSockets.ino`.
 
 | Сигнал | GPIO ESP32-C3 |
 | --- | --- |
@@ -60,13 +60,24 @@ GPIO 20 и GPIO 21 заняты управлением мотором A. Ске�
  ##Фотографии прототипа
  3D-печать деталей
  <img width="1280" height="720" alt="photo_2026-11-27_01-23-18" src="https://github.com/user-attachments/assets/a22833fd-4fe9-4fc6-a0a5-c4ea6ad4698e" />
+
+Вид спереди
+
+<img width="2560" height="1440" alt="photo_6_2026-12-07_21-56-52" src="https://github.com/user-attachments/assets/1b7a2142-dec8-4f76-b51b-d670bef8440b" />
+
  
  Вид сбоку
 <img width="2560" height="1440" alt="photo_5_2026-12-07_21-56-52" src="https://github.com/user-attachments/assets/d6b3273e-4809-430a-80af-7cf524ed4985" />
+
+Вид сзади
+
+<img width="2560" height="1440" alt="photo_8_2026-12-07_21-56-52" src="https://github.com/user-attachments/assets/6e5eb271-9039-4744-9a1b-3283cccf138c" />
+
 
 Колеса
 
 <img width="1440" height="2560" alt="photo_1_2026-12-07_21-56-52" src="https://github.com/user-attachments/assets/4ddad167-57d6-4001-bbdd-6d11780b0bbf" />
 <img width="1440" height="2560" alt="photo_3_2026-12-07_21-56-52" src="https://github.com/user-attachments/assets/1abf8e83-1755-4400-948f-96c7fd96d0b3" />
+<img width="2560" height="1440" alt="photo_4_2026-12-07_21-56-52" src="https://github.com/user-attachments/assets/3851e6da-dd75-47fe-a97a-3b82d20b82bd" />
 
 
